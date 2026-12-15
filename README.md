@@ -29,6 +29,7 @@ The application uses file handling to store account details and transaction reco
 
 ##  Project Structure
 
+```text
 BankingInformationSystem/
 │
 ├── BankingInformationSystem.java
@@ -45,6 +46,7 @@ BankingInformationSystem/
 ├── TransactionHistoryFrame.java
 ├── UpdateAccountFrame.java
 └── WithdrawFrame.java
+```
 
 ##  File Descriptions
 
@@ -67,6 +69,7 @@ BankingInformationSystem/
 ##  How to Run the Project
 
 ### Prerequisites
+
 - Java Development Kit (JDK)
 - VS Code or Eclipse IDE
 
@@ -88,16 +91,17 @@ java BankingInformationSystem
 ##  Data Storage
 
 The application uses file handling to store:
+
 - Account information
 - Transaction records
 
-The data is saved in text files and can be retrieved when needed.
+The stored information can be retrieved when needed.
 
 **Note:** Personal account information and transaction data files are excluded from this public repository for privacy and security.
 
 ##  Project Objective
 
-The main objective of this project is to develop a simple banking application that performs essential banking operations and provides practical experience in Core Java, Java Swing, Object-Oriented Programming, and File Handling.
+The main objective of this project is to develop a simple banking application that performs essential banking operations and provides practical experience in Core Java, Object-Oriented Programming, Java Swing, and File Handling.
 
 ##  Author
 
