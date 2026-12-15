@@ -29,7 +29,6 @@ The application uses file handling to store account details and transaction reco
 
 ##  Project Structure
 
-```
 BankingInformationSystem/
 │
 ├── BankingInformationSystem.java
@@ -46,7 +45,6 @@ BankingInformationSystem/
 ├── TransactionHistoryFrame.java
 ├── UpdateAccountFrame.java
 └── WithdrawFrame.java
-```
 
 ##  File Descriptions
 
