@@ -29,7 +29,7 @@ The application uses file handling to store account details and transaction reco
 
 ##  Project Structure
 
-```text
+```
 BankingInformationSystem/
 │
 ├── BankingInformationSystem.java
